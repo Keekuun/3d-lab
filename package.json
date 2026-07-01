@@ -1,0 +1,20 @@
+{
+  "name": "3d-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WebGL & Three.js 学习笔记与 Demo · 3d.zkkysqs.top",
+  "type": "module",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "webgl:dev": "pnpm --dir apps/webgl-demos dev",
+    "webgl:build": "pnpm --dir apps/webgl-demos build",
+    "threejs:dev": "pnpm --dir apps/threejs-demos dev --port 5174",
+    "threejs:build": "pnpm --dir apps/threejs-demos build"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
